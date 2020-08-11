@@ -32,7 +32,7 @@
         3: {
             id: 3,
             title: "2014 MVP Acceptance Speech",
-            description: "You're the real MVP!"
+            description: "You're the real MVP..."
         }
       },
       comments: {
