@@ -1,4 +1,4 @@
-# Postgres Database Schema
+# Database Schema
 
 ## `users`
 
@@ -16,21 +16,28 @@
 
 | **column name** | **data type** | **details** |
 | ------------- |-------------|-----|
-| `video_id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
-| `comments` | string | not null |
-| `likes` | string | not null |
+| `id` | integer | not null, primary key |
+| `uploader_id` | integer | not null, indexed, foreign key |
+| `title` | string | not null, indexed |
+| `description` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ## `likes`
 
 | **column name** | **data type** | **details** |
 | ------------- |-------------| -----|
-| `liker_id` | integer | not null, primary key |
-| `video_id` | integer | not null, indexed, foreign key |
+| `id` | integer | not null, primary key |
+| `liker_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ## `comments`
 
 | **column name** | **data type** | **details** |
 | ------------- |-------------| -----|
-| `liker_id` | integer | not null, primary key |
-| `video_id` | integer | not null, indexed, foreign key |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, indexed, foreign key |
+| `body` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
