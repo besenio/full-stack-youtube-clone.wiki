@@ -15,10 +15,10 @@ Probable-Broccoli, a YouTube clone, is a video sharing application where users c
 **4. Likes/dislikes for videos**
 * Logged in users can like and dislike videos
 
-**5. Comments**
+**5. Comment on Videos**
 * Logged in users can comment on any videos
 
-**6. Search**
+**6. Search Videos Library**
 * Users can search the website for videos pertaining to that specific search
 
 **7. Production README**
