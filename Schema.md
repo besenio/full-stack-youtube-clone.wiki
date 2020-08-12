@@ -23,6 +23,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `uploader_id` references `users`
+
 ## `likes`
 
 | **column name** | **data type** | **details** |
@@ -32,6 +34,9 @@
 | `video_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* `liker_id` references `users`
+* `video_id` references `videos`
 
 ## `comments`
 
@@ -43,3 +48,6 @@
 | `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* `author_id` references `users`
+* `video_id` references `videos`
