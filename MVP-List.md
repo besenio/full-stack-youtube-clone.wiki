@@ -1,6 +1,6 @@
 # MVP List
 
-Probable-Broccoli, a YouTube clone, is a video sharing application where users can upload, watch, and share videos.
+ViewTube, a YouTube clone, is a video sharing application where users can upload, watch, and share videos.
 
 **1. Hosting on Heroku (08/17/2020)**
 
