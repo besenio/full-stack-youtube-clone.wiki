@@ -1,4 +1,4 @@
-# Welcome to the probable-broccoli wiki!
+# Welcome to the ViewTube wiki!
 
 ## Design Documents
 * [MVP List](https://github.com/besenio/probable-broccoli/wiki/MVP-List)
